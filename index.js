@@ -87,7 +87,8 @@ export function apply(ctx) {
 
   // Ship the widget with the plugin: install it under LOCALAPPDATA and start it.
   try {
-    const assetPath = join(HERE, 'assets', 'FatFishHud.exe')
+    const assetPath = [join(HERE, 'assets', 'FatFishHud.exe'), join(HERE, 'FatFishHud.exe')]
+      .find((candidate) => existsSync(candidate))
     const installedPath = join(baseDir, 'FatFishHud.exe')
     const versionPath = join(baseDir, 'app.version')
     let version = '0'
@@ -102,7 +103,7 @@ export function apply(ctx) {
     } catch {
       /* First install. */
     }
-    if (existsSync(assetPath) && stored !== version) {
+    if (assetPath !== undefined && stored !== version) {
       try {
         copyFileSync(assetPath, installedPath)
         writeFileSync(versionPath, version)
