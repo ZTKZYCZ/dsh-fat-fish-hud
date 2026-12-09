@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fat fish usage data source",
+    "description": "Feeds the desktop FatFishHud.exe always-on-top window with live data: account balance and spend every 8 seconds, the current session's tokens and API call count every second, and the USD exchange rate at startup and every 6 hours, all written to %LOCALAPPDATA%\\dsh-fat-fish-hud\\data.json. The window itself is the standalone FatFishHud.exe (no admin rights, no scripts); this plugin renders no UI."
+  }
+}

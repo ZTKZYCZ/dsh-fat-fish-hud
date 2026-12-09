@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "大肥鱼用量数据源",
+    "description": "为桌面上的 FatFishHud.exe 置顶小窗提供实时数据：每 8 秒读取登录账号的余额与消费，每秒汇总当前会话的 Token 和 API 调用次数，并写入 %LOCALAPPDATA%\\dsh-fat-fish-hud\\data.json；美元汇率启动时读取、每 6 小时更新。小窗本体是独立程序 FatFishHud.exe（双击即用，无需管理员权限），本插件本身不显示界面。"
+  }
+}
